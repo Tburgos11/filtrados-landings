@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filtrados · La comunidad que decide qué VIP entra</title>
+<meta name="claude:search" content="Landing enfocada en comunidad para una plataforma de canales VIP de análisis deportivo: metas colectivas, votaciones diarias y programa de referidos. Diseño oscuro con degradados violeta y cyan y un celular de ejemplo.">
+<meta name="description" content="Únete a la comunidad Filtrados: vota nuevos canales, desbloquea Metas VIP y empieza con 5 canales VIP gratis durante 30 días.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0B12;--card:#15151F;--line:rgba(255,255,255,.09);--v:#C600FF;--p:#8A00FF;--c:#00E5FF;--a:#00A3FF;--mut:#A6A6BF;--grad:linear-gradient(90deg,#C600FF,#8A00FF 40%,#00A3FF 75%,#00E5FF)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Montserrat,system-ui,sans-serif;background:var(--bg);color:#fff;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.gt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 28px;font-size:16px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-main{background:var(--grad);box-shadow:0 12px 40px -12px rgba(198,0,255,.8)}
+.btn-line{border:1px solid rgba(255,255,255,.2)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.04em;font-size:20px}
+.logo svg{width:32px;height:32px}
+/* HERO split */
+.hero{position:relative;padding:40px 0 100px}
+.hero:before{content:"";position:absolute;width:700px;height:700px;right:-200px;top:-150px;border-radius:50%;background:radial-gradient(circle,rgba(138,0,255,.45),transparent 65%);z-index:-1}
+.hero:after{content:"";position:absolute;width:500px;height:500px;left:-200px;bottom:-100px;border-radius:50%;background:radial-gradient(circle,rgba(0,229,255,.22),transparent 65%);z-index:-1}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.kicker{display:inline-block;font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;padding:8px 14px;border-radius:8px;background:rgba(198,0,255,.12);color:#E9A6FF;border:1px solid rgba(198,0,255,.35)}
+.hero h1{font-size:clamp(40px,5.6vw,72px);font-weight:900;line-height:1;letter-spacing:-.025em;margin:22px 0}
+.hero p{font-size:19px;color:var(--mut);max-width:520px;margin-bottom:34px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.offer{margin-top:28px;display:flex;align-items:center;gap:14px;padding:14px 18px;border-radius:16px;background:var(--card);border:1px solid var(--line);max-width:460px}
+.offer b{font-size:28px;font-weight:900}
+.offer span{font-size:14px;color:var(--mut)}
+/* phone */
+.phone{justify-self:center;width:310px;height:630px;border-radius:46px;padding:12px;background:linear-gradient(160deg,#2b2b3a,#0e0e16);box-shadow:0 40px 120px -30px rgba(198,0,255,.55),inset 0 0 0 1px rgba(255,255,255,.12);transform:rotate(-4deg)}
+.screen{height:100%;border-radius:36px;background:#0d0d16;overflow:hidden;padding:44px 18px 18px;position:relative}
+.screen:before{content:"";position:absolute;top:12px;left:50%;transform:translateX(-50%);width:90px;height:24px;border-radius:20px;background:#000}
+.screen h5{font-size:13px;color:var(--mut);font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
+.meta{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin-bottom:12px}
+.meta .top{display:flex;justify-content:space-between;font-size:13px;font-weight:700;margin-bottom:10px}
+.meta .top em{font-style:normal;color:var(--c)}
+.track{height:8px;border-radius:9px;background:rgba(255,255,255,.08);overflow:hidden}
+.track i{display:block;height:100%;border-radius:9px;background:var(--grad)}
+.meta small{display:block;margin-top:8px;font-size:11px;color:var(--mut)}
+.vote{display:flex;align-items:center;justify-content:space-between;padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.04);margin-bottom:8px;font-size:13px;font-weight:600}
+.vote button{font:inherit;font-size:11px;font-weight:700;padding:6px 12px;border-radius:99px;border:0;color:#fff;background:var(--grad)}
+.demo{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-size:10px;color:#6c6c86}
+section{padding:100px 0}
+.head{max-width:680px;margin-bottom:56px}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--c);margin-bottom:12px}
+h2{font-size:clamp(32px,4.2vw,50px);font-weight:900;line-height:1.05;letter-spacing:-.02em;margin-bottom:16px}
+.head p{color:var(--mut);font-size:17px}
+/* pillars - big alternating */
+.pillar{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-bottom:90px}
+.pillar:nth-child(even) .vis{order:-1}
+.pillar .num{font-size:96px;font-weight:900;line-height:.9;opacity:.9}
+.pillar h3{font-size:32px;font-weight:800;margin:10px 0 12px}
+.pillar p{color:var(--mut);font-size:17px;margin-bottom:18px}
+.pillar ul{list-style:none;display:grid;gap:10px}
+.pillar li{padding-left:28px;position:relative;font-size:15px}
+.pillar li:before{content:"";position:absolute;left:0;top:7px;width:14px;height:14px;border-radius:4px;background:var(--grad)}
+.vis{border-radius:28px;padding:34px;min-height:320px;background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(135deg,rgba(198,0,255,.6),rgba(0,229,255,.4)) border-box;border:1px solid transparent;position:relative;overflow:hidden}
+.vis:after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(198,0,255,.35),transparent 70%)}
+.bars{display:flex;align-items:flex-end;gap:14px;height:220px}
+.bars div{flex:1;border-radius:12px 12px 4px 4px;background:var(--grad);opacity:.85;position:relative}
+.bars div span{position:absolute;top:-24px;left:0;right:0;text-align:center;font-size:12px;font-weight:700}
+.bars-l{display:flex;gap:14px;margin-top:10px}.bars-l span{flex:1;text-align:center;font-size:11px;color:var(--mut)}
+.ref{display:grid;place-items:center;text-align:center;gap:6px;min-height:280px}
+.ref .big{font-size:110px;font-weight:900;line-height:1}
+.ref code{font-family:inherit;font-weight:700;letter-spacing:.08em;padding:10px 18px;border-radius:12px;border:1px dashed rgba(0,229,255,.6);color:var(--c);margin-top:12px}
+/* plans strip */
+.strip{display:grid;grid-template-columns:repeat(3,1fr);border-radius:28px;overflow:hidden;border:1px solid var(--line)}
+.strip > div{padding:36px 30px;background:var(--card);border-right:1px solid var(--line)}
+.strip > div:last-child{border:0}
+.strip .mid{background:linear-gradient(180deg,rgba(198,0,255,.18),rgba(0,229,255,.06)),var(--card)}
+.strip h4{font-size:15px;color:var(--mut);font-weight:600}
+.strip .pr{font-size:42px;font-weight:900;margin:6px 0 14px}
+.strip .pr small{font-size:14px;color:var(--mut);font-weight:500}
+.strip p{font-size:15px;color:#d8d8ea;min-height:72px}
+.strip a{margin-top:18px;display:inline-block;font-weight:700;color:var(--c)}
+.note{font-size:13px;color:var(--mut);margin-top:16px;text-align:center}
+/* marquee */
+.marq{border-block:1px solid var(--line);overflow:hidden;padding:20px 0;background:#0f0f19}
+.marq div{display:flex;gap:46px;white-space:nowrap;animation:m 30s linear infinite;font-weight:800;font-size:20px;letter-spacing:.06em;text-transform:uppercase;color:#5a5a75}
+.marq b{color:#fff}
+@keyframes m{to{transform:translateX(-50%)}}
+.cta{text-align:center;padding:110px 24px;position:relative}
+.cta:before{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 50% 50%,rgba(138,0,255,.35),transparent 70%);z-index:-1}
+.cta p{color:var(--mut);margin:0 auto 32px;max-width:520px;font-size:17px}
+footer{border-top:1px solid var(--line);padding:36px 0;color:var(--mut);font-size:13px}
+footer .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap}
+@media (max-width:920px){
+ .hero .wrap,.pillar{grid-template-columns:1fr}
+ .pillar:nth-child(even) .vis{order:0}
+ .phone{transform:none;width:280px;height:570px}
+ .strip{grid-template-columns:1fr}.strip > div{border-right:0;border-bottom:1px solid var(--line)}
+ nav .btn-line{display:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<linearGradient id="lg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#8A00FF"/><stop offset=".45" stop-color="#C600FF"/><stop offset="1" stop-color="#00E5FF"/></linearGradient>
+<symbol id="logo" viewBox="0 0 48 48"><path d="M14 4h32l-7 10H22l-2 6h17l-7 10H17L12 44H1z" fill="url(#lg)"/></symbol>
+</defs></svg>
+
+<nav><div class="wrap">
+ <a class="logo" href="https://filtrados.org/" data-keep-utm><svg><use href="#logo"/></svg>FILTRADOS</a>
+ <div style="display:flex;gap:10px"><a class="btn btn-line" href="https://filtrados.org/explorar" data-keep-utm data-cta="nav-explorar" style="padding:10px 20px;font-size:14px">Explorar</a><a class="btn btn-main" href="https://filtrados.org/registro" data-keep-utm data-cta="nav" style="padding:10px 20px;font-size:14px">Unirme</a></div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+ <div>
+  <span class="kicker">Comunidad Filtrados</span>
+  <h1>La comunidad que decide <span class="gt">qué VIP entra</span></h1>
+  <p>En Filtrados no solo sigues canales de análisis deportivo: votas los próximos, desbloqueas Metas VIP con la comunidad y ganas bonos invitando a tus amigos.</p>
+  <div class="ctas">
+   <a class="btn btn-main" href="https://filtrados.org/registro" data-keep-utm data-cta="hero">Unirme con Google</a>
+   <a class="btn btn-line" href="#como" data-cta="hero-como">Cómo funciona</a>
+  </div>
+  <div class="offer"><b class="gt">5 VIP</b><span>gratis durante 30 días al registrarte.<br>Sin tarjeta y sin renovación automática.</span></div>
+ </div>
+ <div class="phone"><div class="screen">
+  <h5>Metas VIP</h5>
+  <div class="meta"><div class="top">Canal nuevo · Fútbol <em>72%</em></div><div class="track"><i style="width:72%"></i></div><small>Faltan pocos aportes para desbloquear</small></div>
+  <div class="meta"><div class="top">Canal nuevo · NBA <em>41%</em></div><div class="track"><i style="width:41%"></i></div><small>All Access tiene acceso anticipado</small></div>
+  <h5 style="margin-top:22px">Votación de hoy</h5>
+  <div class="vote">Propuesta A <button>Votar</button></div>
+  <div class="vote">Propuesta B <button>Votar</button></div>
+  <div class="vote">Propuesta C <button>Votar</button></div>
+  <div class="demo">Vista ilustrativa con datos de ejemplo</div>
+ </div></div>
+</div></header>
+
+<div class="marq"><div>
+ <span><b>Canales VIP reales</b></span><span>·</span><span>Metas y recompensas</span><span>·</span><span><b>Comunidad activa</b></span><span>·</span><span>Sin cargos automáticos</span><span>·</span>
+ <span><b>Canales VIP reales</b></span><span>·</span><span>Metas y recompensas</span><span>·</span><span><b>Comunidad activa</b></span><span>·</span><span>Sin cargos automáticos</span><span>·</span>
+</div></div>
+
+<section id="como"><div class="wrap">
+ <div class="head"><div class="eyebrow">Así se vive Filtrados</div><h2>Tres formas de ser parte</h2><p>Perspectivas distintas, una sola comunidad deportiva.</p></div>
+
+ <div class="pillar">
+  <div><div class="num gt">01</div><h3>Metas VIP</h3><p>Cada nuevo canal tiene una meta. Aporta junto a la comunidad y, cuando se completa, el canal se desbloquea para todos los que participaron.</p>
+   <ul><li>Progreso visible en tiempo real</li><li>All Access entra antes a las Metas elegibles</li></ul></div>
+  <div class="vis"><div class="meta" style="background:transparent;border:0;padding:0"><div class="top" style="font-size:16px">Meta en curso <em>72%</em></div><div class="track" style="height:14px"><i style="width:72%"></i></div><small>Ejemplo ilustrativo</small></div>
+   <div class="meta" style="background:transparent;border:0;padding:0;margin-top:26px"><div class="top" style="font-size:16px">Próxima meta <em>41%</em></div><div class="track" style="height:14px"><i style="width:41%"></i></div></div>
+   <div class="meta" style="background:transparent;border:0;padding:0;margin-top:26px"><div class="top" style="font-size:16px">Recién desbloqueada <em>100%</em></div><div class="track" style="height:14px"><i style="width:100%"></i></div></div></div>
+ </div>
+
+ <div class="pillar">
+  <div><div class="num gt">02</div><h3>Votaciones diarias</h3><p>Propón los canales que quieres ver y vota cada día. Los más votados son los siguientes en llegar al catálogo.</p>
+   <ul><li>Una votación nueva cada día</li><li>Tú propones, la comunidad decide</li></ul></div>
+  <div class="vis"><div class="bars"><div style="height:85%"><span>A</span></div><div style="height:62%"><span>B</span></div><div style="height:48%"><span>C</span></div><div style="height:30%"><span>D</span></div></div><div class="bars-l"><span>Prop. A</span><span>Prop. B</span><span>Prop. C</span><span>Prop. D</span></div></div>
+ </div>
+
+ <div class="pillar">
+  <div><div class="num gt">03</div><h3>Invita y gana</h3><p>Comparte tu enlace de invitación. Cuando tu invitado haga su primera recarga válida, recibes $5 en bonos.</p>
+   <ul><li>Tu enlace personal filtrados.org/i/…</li><li>Sin límite de invitaciones</li></ul></div>
+  <div class="vis ref"><div class="big gt">$5</div><div style="color:var(--mut)">en bonos por cada amigo</div><code>filtrados.org/i/TUCODIGO</code></div>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <div class="head"><div class="eyebrow">Membresías</div><h2>Elige cómo seguir después de tu bienvenida</h2></div>
+ <div class="strip">
+  <div><h4>Bienvenida</h4><div class="pr">$0 <small>30 días</small></div><p>5 canales VIP a elección para conocer la comunidad. Sin tarjeta.</p><a href="https://filtrados.org/registro" data-keep-utm data-cta="plan-bienvenida">Activar gratis →</a></div>
+  <div class="mid"><h4>Plan Quíntuple</h4><div class="pr">$19,99 <small>30 días</small></div><p>5 canales VIP a elección con acceso inmediato.</p><a href="https://filtrados.org/planes" data-keep-utm data-cta="plan-quintuple">Elegir Quíntuple →</a></div>
+  <div><h4>All Access</h4><div class="pr">$29,99 <small>30 días</small></div><p>Todo el catálogo VIP y acceso anticipado a Metas VIP elegibles.</p><a href="https://filtrados.org/planes" data-keep-utm data-cta="plan-allaccess">Elegir All Access →</a></div>
+ </div>
+ <p class="note">Ningún plan se renueva automáticamente.</p>
+</div></section>
+
+<div class="cta">
+ <h2>Tu lugar en la comunidad <span class="gt">ya está listo</span></h2>
+ <p>Empieza con 5 canales VIP gratis durante 30 días y participa desde el primer día.</p>
+ <a class="btn btn-main" href="https://filtrados.org/registro" data-keep-utm data-cta="final">Unirme con Google</a>
+ <p style="margin-top:18px;font-size:14px"><a href="https://play.google.com/store/apps/details?id=org.filtrados.app" data-keep-utm data-cta="app" style="color:var(--c)">Disponible en Google Play →</a></p>
+</div>
+
+<footer><div class="wrap">
+ <span><b style="color:#fff">No somos casa de apuestas.</b> Filtrados reúne análisis deportivo y no promete ganancias. Solo mayores de 18 años.</span>
+ <span><a href="https://filtrados.org/terminos">Términos</a> · <a href="https://filtrados.org/privacidad">Privacidad</a></span>
+</div></footer>
+
+<script>
+(function(){var q=new URLSearchParams(location.search);if(![...q.keys()].length)return;
+document.querySelectorAll('a[data-keep-utm]').forEach(function(a){var u=new URL(a.href);q.forEach(function(v,k){if(!u.searchParams.has(k))u.searchParams.set(k,v)});a.href=u.toString()})})();
+document.addEventListener('click',function(e){var a=e.target.closest('[data-cta]');if(!a)return;window.dataLayer=window.dataLayer||[];dataLayer.push({event:'cta_click',cta_position:a.dataset.cta,landing:'modelo-2-comunidad'})});
+</script>
+</body>
+</html>

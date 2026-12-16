@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filtrados · Una membresía. Múltiples VIP.</title>
+<meta name="claude:search" content="Landing tipo catálogo para una plataforma de canales VIP de análisis deportivo, con mosaico de bloques, buscador, catálogo filtrable por deporte y tabla comparativa de planes. Estilo oscuro con degradados violeta y cyan.">
+<meta name="description" content="Explora el catálogo de canales VIP de análisis deportivo, compara planes y empieza con 5 canales gratis durante 30 días.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0B12;--card:#14141E;--card2:#1B1B28;--line:rgba(255,255,255,.08);--v:#C600FF;--p:#8A00FF;--c:#00E5FF;--a:#00A3FF;--mut:#A3A3BD;--grad:linear-gradient(90deg,#C600FF,#8A00FF 40%,#00A3FF 75%,#00E5FF)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Montserrat,system-ui,sans-serif;background:var(--bg);color:#fff;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.gt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;border-radius:12px;padding:14px 22px;font-size:15px;transition:transform .15s,filter .15s}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.1)}
+.btn-main{background:var(--grad)}
+.btn-soft{background:var(--card2);border:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.04em;font-size:19px}
+.logo svg{width:30px;height:30px}
+/* BENTO HERO */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(150px,auto);gap:16px;padding:24px 0 70px}
+.tile{border-radius:24px;background:var(--card);border:1px solid var(--line);padding:26px;position:relative;overflow:hidden}
+.t-main{grid-column:span 3;grid-row:span 2;padding:48px;background:
+ radial-gradient(500px 260px at 100% 0,rgba(0,229,255,.28),transparent 70%),
+ radial-gradient(520px 300px at 0 100%,rgba(198,0,255,.4),transparent 70%),var(--card)}
+.t-main:after{content:"";position:absolute;right:-80px;bottom:-80px;width:320px;height:320px;border-radius:50%;border:2px solid rgba(255,255,255,.07);box-shadow:inset 0 0 0 40px rgba(255,255,255,.015),0 0 0 40px rgba(255,255,255,.02)}
+.t-main small{font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--c);font-size:12px}
+.t-main h1{font-size:clamp(38px,5vw,66px);font-weight:800;line-height:1.02;letter-spacing:-.02em;margin:16px 0 16px;max-width:680px}
+.t-main p{color:var(--mut);font-size:18px;max-width:520px;margin-bottom:28px}
+.search{display:flex;max-width:520px;background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:6px;gap:6px}
+.search input{flex:1;background:transparent;border:0;color:#fff;font:inherit;font-size:15px;padding:0 12px;outline:none}
+.search input::placeholder{color:#7d7d96}
+.t-offer{grid-row:span 2;background:var(--grad);display:flex;flex-direction:column;justify-content:space-between;border:0}
+.t-offer .n{font-size:96px;font-weight:800;line-height:.9}
+.t-offer h3{font-size:22px;line-height:1.15;margin:6px 0 10px}
+.t-offer p{font-size:14px;opacity:.9}
+.t-offer .btn{background:#0B0B12;margin-top:20px}
+.t-stat{display:flex;flex-direction:column;justify-content:center}
+.t-stat b{font-size:30px;font-weight:800}
+.t-stat span{color:var(--mut);font-size:14px}
+.t-stat svg{width:30px;height:30px;stroke:url(#lg);margin-bottom:10px}
+/* CATALOG */
+section{padding:80px 0}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:30px}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:800;line-height:1.1;letter-spacing:-.01em}
+.sh p{color:var(--mut);margin-top:8px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{font:inherit;font-size:14px;font-weight:600;color:var(--mut);background:var(--card);border:1px solid var(--line);padding:9px 16px;border-radius:99px;cursor:pointer}
+.filters button.on{color:#fff;background:linear-gradient(var(--card2),var(--card2)) padding-box,var(--grad) border-box;border:1px solid transparent}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{border-radius:20px;background:var(--card);border:1px solid var(--line);padding:20px;display:flex;flex-direction:column;gap:14px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:rgba(0,229,255,.45);transform:translateY(-3px)}
+.card .hd{display:flex;gap:12px;align-items:center}
+.av{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-weight:800;background:var(--grad);flex:none}
+.card h3{font-size:16px;line-height:1.2}
+.card .sp{font-size:12px;color:var(--mut)}
+.card p{font-size:14px;color:#cfcfe2;flex:1}
+.card .ft{display:flex;justify-content:space-between;align-items:center;font-size:13px}
+.badge{font-size:11px;font-weight:700;letter-spacing:.08em;padding:4px 9px;border-radius:6px;background:rgba(198,0,255,.15);color:#E7A3FF}
+.card .ft a{font-weight:700;color:var(--c)}
+.card.ex{opacity:.7}
+.hide{display:none}
+.more{text-align:center;margin-top:28px}
+/* COMPARE */
+.table{border-radius:24px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:18px 22px;text-align:center;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left;color:#d6d6e8}
+thead th{padding:28px 22px;vertical-align:bottom}
+thead th h4{font-size:17px}
+thead th .p{font-size:30px;font-weight:800;margin-top:4px}
+thead th .p small{font-size:13px;color:var(--mut);font-weight:500}
+.col-hot{background:linear-gradient(180deg,rgba(198,0,255,.16),rgba(0,229,255,.05))}
+thead .col-hot{position:relative;padding-top:46px}
+thead .col-hot:before{content:"Recomendado";position:absolute;top:10px;left:50%;transform:translateX(-50%);font-size:11px;font-weight:700;letter-spacing:.08em;padding:4px 10px;border-radius:99px;background:var(--grad)}
+.y{color:var(--c);font-weight:800}
+.x{color:#55556c}
+tfoot td{border:0;padding:22px}
+/* APP */
+.app{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;border-radius:28px;padding:50px;background:radial-gradient(400px 240px at 100% 50%,rgba(0,163,255,.35),transparent 70%),var(--card);border:1px solid var(--line)}
+.app p{color:var(--mut);margin:12px 0 24px;max-width:520px}
+.app ul{list-style:none;display:flex;gap:18px;flex-wrap:wrap;color:#d6d6e8;font-size:14px;margin-bottom:26px}
+.app li:before{content:"● ";color:var(--c)}
+.gp{display:inline-flex;align-items:center;gap:12px;background:#000;border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:10px 20px}
+.gp small{display:block;font-size:10px;letter-spacing:.06em;opacity:.8}
+.gp b{font-size:18px}
+.mini{justify-self:center;width:200px;height:400px;border-radius:34px;padding:10px;background:#1f1f2c;box-shadow:0 30px 80px -20px rgba(0,229,255,.4)}
+.mini div{height:100%;border-radius:26px;background:radial-gradient(circle at 50% 35%,rgba(198,0,255,.5),transparent 60%),#0d0d16;display:grid;place-items:center}
+.mini svg{width:80px;height:80px}
+footer{border-top:1px solid var(--line);padding:34px 0;margin-top:60px;color:var(--mut);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media (max-width:980px){
+ .bento{grid-template-columns:1fr 1fr}
+ .t-main{grid-column:span 2;padding:32px}
+ .t-offer{grid-column:span 2;grid-row:auto}
+ .grid{grid-template-columns:1fr 1fr}
+ .app{grid-template-columns:1fr;padding:32px}.mini{display:none}
+ .table{overflow-x:auto}table{min-width:620px}
+}
+@media (max-width:560px){.grid{grid-template-columns:1fr}.search{flex-direction:column}.search input{padding:12px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<linearGradient id="lg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#8A00FF"/><stop offset=".45" stop-color="#C600FF"/><stop offset="1" stop-color="#00E5FF"/></linearGradient>
+<symbol id="logo" viewBox="0 0 48 48"><path d="M14 4h32l-7 10H22l-2 6h17l-7 10H17L12 44H1z" fill="url(#lg)"/></symbol>
+</defs></svg>
+
+<nav><div class="wrap">
+ <a class="logo" href="https://filtrados.org/" data-keep-utm><svg><use href="#logo"/></svg>FILTRADOS</a>
+ <a class="btn btn-main" href="https://filtrados.org/registro" data-keep-utm data-cta="nav" style="padding:10px 18px;font-size:14px">Empezar gratis</a>
+</div></nav>
+
+<div class="wrap"><div class="bento">
+ <div class="tile t-main">
+  <small>Catálogo VIP de análisis deportivo</small>
+  <h1>Una membresía. <span class="gt">Múltiples VIP.</span></h1>
+  <p>Encuentra a los analistas que quieres seguir, compara planes y paga solo por lo que usas.</p>
+  <form class="search" action="https://filtrados.org/explorar" method="get" data-cta="buscador">
+   <input name="q" placeholder="Busca un canal, deporte o liga" aria-label="Buscar canales">
+   <button class="btn btn-main" type="submit" style="border:0;cursor:pointer;font:inherit;font-weight:700">Explorar</button>
+  </form>
+ </div>
+ <div class="tile t-offer">
+  <div><div class="n">5</div><h3>canales VIP gratis por 30 días</h3><p>Al registrarte. Sin tarjeta bancaria.</p></div>
+  <a class="btn" href="https://filtrados.org/registro" data-keep-utm data-cta="hero-oferta">Activar con Google</a>
+ </div>
+ <div class="tile t-stat"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M3 12a9 9 0 1 0 3-6.7M3 4v5h5"/></svg><b>0</b><span>renovaciones automáticas</span></div>
+ <div class="tile t-stat"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><b>Inmediato</b><span>acceso al pagar tu plan</span></div>
+ <div class="tile t-stat"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-4 3-6 7-6s7 2 7 6"/><path d="M17 11v6M14 14h6"/></svg><b>$5</b><span>en bonos por cada referido</span></div>
+ <div class="tile t-stat"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg><b>Web + Android</b><span>en Google Play</span></div>
+</div></div>
+
+<section id="catalogo" style="padding-top:20px"><div class="wrap">
+ <div class="sh"><div><h2>Explora los canales</h2><p>Filtra por deporte y elige tus 5 favoritos para la bienvenida.</p></div>
+  <div class="filters" role="tablist">
+   <button class="on" data-f="all">Todos</button><button data-f="futbol">Fútbol</button><button data-f="basket">Básquet</button><button data-f="tenis">Tenis</button><button data-f="mix">Varios</button>
+  </div></div>
+ <div class="grid" id="grid">
+  <div class="card" data-s="futbol mix"><div class="hd"><div class="av">LR</div><div><h3>Las ricas FijasVIP</h3><div class="sp">Deportes del canal</div></div></div><p>Descripción breve del estilo de análisis del canal.</p><div class="ft"><span class="badge">VIP</span><a href="https://filtrados.org/explorar" data-keep-utm data-cta="canal">Ver ficha →</a></div></div>
+  <div class="card" data-s="futbol"><div class="hd"><div class="av">JB</div><div><h3>JBVIP</h3><div class="sp">Deportes del canal</div></div></div><p>Descripción breve del estilo de análisis del canal.</p><div class="ft"><span class="badge">VIP</span><a href="https://filtrados.org/explorar" data-keep-utm data-cta="canal">Ver ficha →</a></div></div>
+  <div class="card" data-s="basket mix"><div class="hd"><div class="av">EI</div><div><h3>El IngenieroVIP</h3><div class="sp">Deportes del canal</div></div></div><p>Descripción breve del estilo de análisis del canal.</p><div class="ft"><span class="badge">VIP</span><a href="https://filtrados.org/explorar" data-keep-utm data-cta="canal">Ver ficha →</a></div></div>
+  <div class="card ex" data-s="tenis"><div class="hd"><div class="av">+</div><div><h3>Canal de ejemplo</h3><div class="sp">Tenis</div></div></div><p>Espacio para otro canal del catálogo.</p><div class="ft"><span class="badge">VIP</span><a href="https://filtrados.org/explorar" data-keep-utm data-cta="canal">Ver ficha →</a></div></div>
+  <div class="card ex" data-s="basket"><div class="hd"><div class="av">+</div><div><h3>Canal de ejemplo</h3><div class="sp">Básquet</div></div></div><p>Espacio para otro canal del catálogo.</p><div class="ft"><span class="badge">VIP</span><a href="https://filtrados.org/explorar" data-keep-utm data-cta="canal">Ver ficha →</a></div></div>
+  <div class="card ex" data-s="futbol"><div class="hd"><div class="av">+</div><div><h3>Canal de ejemplo</h3><div class="sp">Fútbol</div></div></div><p>Espacio para otro canal del catálogo.</p><div class="ft"><span class="badge">VIP</span><a href="https://filtrados.org/explorar" data-keep-utm data-cta="canal">Ver ficha →</a></div></div>
+  <div class="card ex" data-s="mix"><div class="hd"><div class="av">+</div><div><h3>Canal de ejemplo</h3><div class="sp">Varios deportes</div></div></div><p>Espacio para otro canal del catálogo.</p><div class="ft"><span class="badge">VIP</span><a href="https://filtrados.org/explorar" data-keep-utm data-cta="canal">Ver ficha →</a></div></div>
+  <div class="card ex" data-s="tenis mix"><div class="hd"><div class="av">+</div><div><h3>Canal de ejemplo</h3><div class="sp">Tenis</div></div></div><p>Espacio para otro canal del catálogo.</p><div class="ft"><span class="badge">VIP</span><a href="https://filtrados.org/explorar" data-keep-utm data-cta="canal">Ver ficha →</a></div></div>
+ </div>
+ <div class="more"><a class="btn btn-soft" href="https://filtrados.org/explorar" data-keep-utm data-cta="catalogo-completo">Ver catálogo completo</a></div>
+</div></section>
+
+<section id="comparar"><div class="wrap">
+ <div class="sh"><div><h2>Compara y elige</h2><p>Todos los planes duran 30 días. Ninguno se renueva solo.</p></div></div>
+ <div class="table"><table>
+  <thead><tr><th style="text-align:left"><span style="color:var(--mut);font-weight:500">Qué incluye</span></th>
+   <th><h4>Bienvenida</h4><div class="p">$0 <small>/30 días</small></div></th>
+   <th class="col-hot"><h4>Plan Quíntuple</h4><div class="p">$19,99 <small>/30 días</small></div></th>
+   <th><h4>All Access</h4><div class="p">$29,99 <small>/30 días</small></div></th></tr></thead>
+  <tbody>
+   <tr><td>Canales VIP</td><td>5 a elección</td><td class="col-hot">5 a elección</td><td>Todo el catálogo</td></tr>
+   <tr><td>Necesita tarjeta</td><td class="y">No</td><td class="col-hot">Recarga de saldo</td><td>Recarga de saldo</td></tr>
+   <tr><td>Acceso inmediato</td><td class="y">✓</td><td class="col-hot y">✓</td><td class="y">✓</td></tr>
+   <tr><td>Acceso anticipado a Metas VIP elegibles</td><td class="x">—</td><td class="col-hot x">—</td><td class="y">✓</td></tr>
+   <tr><td>Votaciones y comunidad</td><td class="y">✓</td><td class="col-hot y">✓</td><td class="y">✓</td></tr>
+   <tr><td>Renovación automática</td><td class="y">No</td><td class="col-hot y">No</td><td class="y">No</td></tr>
+   <tr><td>Disponibilidad</td><td>Una vez por cuenta nueva</td><td class="col-hot">Siempre</td><td>Siempre</td></tr>
+  </tbody>
+  <tfoot><tr><td></td>
+   <td><a class="btn btn-soft" href="https://filtrados.org/registro" data-keep-utm data-cta="tabla-bienvenida">Activar gratis</a></td>
+   <td class="col-hot"><a class="btn btn-main" href="https://filtrados.org/planes" data-keep-utm data-cta="tabla-quintuple">Elegir Quíntuple</a></td>
+   <td><a class="btn btn-soft" href="https://filtrados.org/planes" data-keep-utm data-cta="tabla-allaccess">Elegir All Access</a></td></tr></tfoot>
+ </table></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="app">
+ <div><h2>Lleva tus VIP en el bolsillo</h2>
+  <p>La app de Filtrados para Android tiene tus canales, tu billetera y la comunidad en un solo lugar. Recarga con Google Play.</p>
+  <ul><li>Tus canales</li><li>Billetera</li><li>Metas y votaciones</li></ul>
+  <a class="gp" href="https://play.google.com/store/apps/details?id=org.filtrados.app" data-keep-utm data-cta="app"><svg width="26" height="28" viewBox="0 0 26 28"><path d="M1 1l14 13L1 27z" fill="#00E5FF"/><path d="M1 1l18 10-4 3z" fill="#34A853"/><path d="M1 27l18-10-4-3z" fill="#EA4335"/><path d="M19 11l5 3-5 3-4-3z" fill="#FBBC05"/></svg><span><small>DISPONIBLE EN</small><b>Google Play</b></span></a>
+ </div>
+ <div class="mini"><div><svg><use href="#logo"/></svg></div></div>
+</div></div></section>
+
+<footer><div class="wrap">
+ <span><b style="color:#fff">No somos casa de apuestas.</b> Filtrados reúne análisis deportivo y no promete ganancias. Solo mayores de 18 años.</span>
+ <span><a href="https://filtrados.org/terminos">Términos</a> · <a href="https://filtrados.org/privacidad">Privacidad</a></span>
+</div></footer>
+
+<script>
+(function(){var q=new URLSearchParams(location.search);if(![...q.keys()].length)return;
+document.querySelectorAll('a[data-keep-utm]').forEach(function(a){var u=new URL(a.href);q.forEach(function(v,k){if(!u.searchParams.has(k))u.searchParams.set(k,v)});a.href=u.toString()});
+var f=document.querySelector('form.search');q.forEach(function(v,k){var i=document.createElement('input');i.type='hidden';i.name=k;i.value=v;f.appendChild(i)})})();
+document.querySelectorAll('.filters button').forEach(function(b){b.onclick=function(){document.querySelectorAll('.filters button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');var f=b.dataset.f;document.querySelectorAll('#grid .card').forEach(function(c){c.classList.toggle('hide',f!=='all'&&c.dataset.s.split(' ').indexOf(f)<0)})}});
+document.addEventListener('click',function(e){var a=e.target.closest('[data-cta]');if(!a||a.tagName==='FORM')return;window.dataLayer=window.dataLayer||[];dataLayer.push({event:'cta_click',cta_position:a.dataset.cta,landing:'modelo-3-catalogo-comparador'})});
+document.querySelector('form.search').addEventListener('submit',function(){window.dataLayer=window.dataLayer||[];dataLayer.push({event:'cta_click',cta_position:'buscador',landing:'modelo-3-catalogo-comparador'})});
+</script>
+</body>
+</html>
