@@ -8,6 +8,7 @@ Cinco propuestas de landing page para Filtrados, en HTML estático (sin build).
 | `modelo-2-comunidad/` | Comunidad: Metas VIP, votaciones, referidos |
 | `modelo-3-catalogo-comparador/` | Catálogo filtrable y comparador de planes |
 | `modelo-4-unificado/` | Une los tres anteriores |
+| `embudo/paso-1/`, `paso-2/`, `paso-3/` | Embudo en 3 páginas: atención, canales, formulario |
 | `modelo-5-captacion-formulario/` | Atención → interés → formulario de registro |
 
 `index.html` en la raíz enlaza los cinco.
@@ -18,3 +19,4 @@ Cinco propuestas de landing page para Filtrados, en HTML estático (sin build).
 - Descripciones de canales, "Canal de ejemplo", porcentajes de Metas y propuestas de votación son contenido de relleno.
 - El logo es una aproximación en SVG del isotipo; reemplazar por el archivo oficial.
 - Modelo 5: el formulario envía `lead_form_start` y `lead_form_submit` a GTM. Para guardar los datos, poner la URL receptora en `FORM_ENDPOINT` dentro del script.
+- Embudo: los UTM pasan de un paso al siguiente; eventos `embudo_paso`, `lead_form_start`, `lead_form_submit`. `FORM_ENDPOINT` en paso-3.
