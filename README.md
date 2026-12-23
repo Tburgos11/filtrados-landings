@@ -17,6 +17,6 @@ Cinco propuestas de landing page para Filtrados, en HTML estático (sin build).
 - Los CTA conservan UTM, gclid, fbclid, ttclid y el código de invitación en el enlace a filtrados.org.
 - Cada clic en un CTA envía `cta_click` al `dataLayer` (GTM) con `cta_position` y `landing`.
 - Descripciones de canales, "Canal de ejemplo", porcentajes de Metas y propuestas de votación son contenido de relleno.
-- El logo es una aproximación en SVG del isotipo; reemplazar por el archivo oficial.
+- Logo: isotipo oficial en `assets/marca/isotipo.png` (96 px; pedir versión SVG o más grande a Filtrados).
 - Modelo 5: el formulario envía `lead_form_start` y `lead_form_submit` a GTM. Para guardar los datos, poner la URL receptora en `FORM_ENDPOINT` dentro del script.
 - Embudo: los UTM pasan de un paso al siguiente; eventos `embudo_paso`, `lead_form_start`, `lead_form_submit`. El paso 3 lleva al registro oficial con Google (filtrados.org/registro) con los UTM; ahí se crea el usuario.
