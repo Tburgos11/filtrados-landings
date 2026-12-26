@@ -8,10 +8,10 @@ Cinco propuestas de landing page para Filtrados, en HTML estático (sin build).
 | `modelo-2-comunidad/` | Comunidad: Metas VIP, votaciones, referidos |
 | `modelo-3-catalogo-comparador/` | Catálogo filtrable y comparador de planes |
 | `modelo-4-unificado/` | Une los tres anteriores |
-| `embudo/paso-1/`, `paso-2/`, `paso-3/` | Embudo en 3 páginas: atención, canales, formulario |
+| `activa/` → `canales/` → `registro/` | Embudo en 3 páginas (las rutas viejas `embudo/paso-N/` redirigen) |
 | `modelo-5-captacion-formulario/` | Atención → interés → formulario de registro |
 
-`index.html` en la raíz enlaza los cinco.
+La raíz redirige a `/activa/` (conservando UTM). `borradores/` es la portada con todos los modelos.
 
 ## Notas
 - Los CTA conservan UTM, gclid, fbclid, ttclid y el código de invitación en el enlace a filtrados.org.
